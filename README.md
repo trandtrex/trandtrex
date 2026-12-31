@@ -1,12 +1,15 @@
-# Unique Commit for trandtrex
+<!-- profile:generated -->
+# Hi, I'm trandtrex
 
-Random data: hhhhhhhhhh
-Date: 2026-08-10
+Working on trandtrex projects and keeping notes in the open.
 
-<!-- docs:getting-started:0ac6413a -->
-## Getting Started
+### Currently working on
 
-After cloning trandtrex, make sure the the required toolchain is available before starting a local build.
+- auto created at 2026-08-10T22:53:07+08:00
 
-- Install dependencies with the package manager you normally use.
-<!-- /docs:getting-started:0ac6413a -->
+<img src="https://github-readme-stats.vercel.app/api?username=trandtrex&show_icons=true&hide_title=true&theme=tokyonight" height="150" />
+
+<img src="https://streak-stats.demolab.com?user=trandtrex&theme=tokyonight&hide_border=true" height="150" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=trandtrex&theme=tokyonight&no-frame=true&row=1&column=4" />
+
